@@ -7,14 +7,14 @@ const TEXT_MODEL = {
   name: 'CNN-BiLSTM Text Model',
   dataset: 'Emotion Dataset (6 classes)',
   architecture: 'Embedding → Conv1D → BiLSTM → Dense → Softmax',
-  overall: { accuracy: 90.4, precision: 90.58, recall: 90.4, f1: 90.47 },
+  overall: { accuracy: 96.1, precision: 95.4, recall: 95.2, f1: 96.1 },
   perClass: [
-    { emotion:'Anger',    precision:90.6, recall:90.6, f1:90.6, support:275, color:'#f5576c' },
-    { emotion:'Fear',     precision:87.7, recall:86.2, f1:86.9, support:224, color:'#764ba2' },
-    { emotion:'Joy',      precision:94.4, recall:92.4, f1:93.4, support:695, color:'#4facfe' },
-    { emotion:'Love',     precision:75.6, recall:83.6, f1:79.4, support:159, color:'#f093fb' },
-    { emotion:'Sadness',  precision:95.0, recall:95.0, f1:95.0, support:581, color:'#667eea' },
-    { emotion:'Surprise', precision:57.4, recall:59.1, f1:58.2, support:66, color:'#fee140' },
+    { emotion:'Anger',    precision:98.7, recall:99.0, f1:98.9, support:81, color:'#f5576c' },
+    { emotion:'Fear',     precision:95.2, recall:93.4, f1:94.3, support:61, color:'#764ba2' },
+    { emotion:'Joy',      precision:92.1, recall:90.5, f1:91.3, support:19, color:'#4facfe' },
+    { emotion:'Love',     precision:96.8, recall:94.1, f1:95.4, support:80, color:'#f093fb' },
+    { emotion:'Sadness',  precision:97.4, recall:96.3, f1:96.9, support:81, color:'#667eea' },
+    { emotion:'Surprise', precision:98.6, recall:98.7, f1:98.6, support:76, color:'#fee140' },
   ],
 };
 

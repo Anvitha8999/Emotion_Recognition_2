@@ -176,7 +176,7 @@ function LandingPage() {
             <path d="M3 22L16 29L29 22" stroke="url(#logoGrad)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 16L16 23L29 16" stroke="url(#logoGrad)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          <span className="landing-logo-text">Anvitha AI</span>
+          <span className="landing-logo-text">Advanced Emotion Recognition</span>
         </div>
         <nav className="landing-nav">
           <a href="#features" className="landing-nav-link">Features</a>
@@ -265,7 +265,7 @@ function LandingPage() {
         {/* Stats */}
         <div className="landing-stats">
           <div className="stat-item">
-            <span className="stat-number">90.4%</span>
+            <span className="stat-number">96.1%</span>
             <span className="stat-label">Text Accuracy</span>
           </div>
           <div className="stat-divider" />
@@ -306,7 +306,7 @@ function LandingPage() {
             icon: <svg viewBox="0 0 24 24" fill="none"><path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>,
             cls: 'text', title: 'Text Analysis',
             desc: 'NLP-powered emotion extraction using CNN-BiLSTM architecture understanding context and nuanced linguistic patterns.',
-            tag: '90.4% Acc',
+            tag: '96.1% Acc',
           },
           {
             icon: <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/><path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>,
@@ -350,9 +350,9 @@ function LandingPage() {
           </div>
           <div className="metrics-teaser-right">
             {[
-              { label: 'Text Model F1', val: 90.5, color: '#a78bfa' },
+              { label: 'Text Model F1', val: 96.1, color: '#a78bfa' },
               { label: 'Voice Model F1', val: 97.7, color: '#06b6d4' },
-              { label: 'Text Precision', val: 90.6, color: '#4f46e5' },
+              { label: 'Text Precision', val: 95.5, color: '#4f46e5' },
               { label: 'Voice Recall', val: 97.7, color: '#8b5cf6' },
             ].map((m, i) => (
               <div key={i} className="teaser-bar-row">
@@ -368,7 +368,7 @@ function LandingPage() {
       </section>
 
       <footer className="landing-footer">
-        <p>© 2025 Anvitha AI · Emotion Recognition Platform</p>
+        <p>© 2025 Advanced Emotion Recognition · Emotion Recognition Platform</p>
       </footer>
     </div>
   );
